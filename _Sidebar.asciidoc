@@ -3,5 +3,5 @@
 * https://github.com/JustinSGD/CityBuild-Wiki/wiki[Home]
 
 #### *Command Usage*
-* User Commands
-* Team/Admin Commands
+* https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands[User-Commands]
+* sdf
