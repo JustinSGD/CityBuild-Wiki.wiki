@@ -2,9 +2,9 @@
 + Optional arguments are marked with square brackets - e.g. `[optional]`
 
 ## Index
-+ /schild
-+ /status `<message>`
-+ /startkick `<player> <reason>`
++ [/schild](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#schild)
++ [/status `<message>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
++ [/startkick `<player> <reason>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
 ***
 ### `/schild`
 **Permissions:** citybuild.schild.use <br>
