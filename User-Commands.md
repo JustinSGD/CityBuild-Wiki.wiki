@@ -1,0 +1,19 @@
++ Required arguments are marked with angle brackets - e.g. `<required>`
++ Optional arguments are marked with square brackets - e.g. `[optional]`
+
+##Index
++ /schild
++ /status `<message>`
++ /startkick `<player> <reason>`
+***
+###`/schild`
+**Permissions:** citybuild.schild.use <br>
+With this command you can edit a sign. It is no longer necessary to dismantle the shield.
+***
+###`/status <message>`
+**Permissions:** citybuild.status.use <br>
+With this command it is possible to set a status when joining a player. Each player can adjust his status individually. This can also be deactivated with `/status off`.
+***
+###`/startkick <player> <reason>`
+**Permissions:** citybuild.startkick.use <br>
+With this command a player can get a time out. A VoteKick starts. Every online player now has the chance to vote. A player is only kicked when the majority have voted for it.
