@@ -1,1 +1,2 @@
 ## Introduction
+The CityBuild plugin is up to date and will be adapted to future Minecraft updates. The special thing about this system is that it is constantly being revised and optimized. It has many useful functions. We are constantly working to implement more features.
