@@ -2,14 +2,14 @@
 + Optional arguments are marked with square brackets - e.g. `[optional]`
 
 ## Index
-+ /clearchat
-+ /food `[set]`
-+ /food `[remove]`
-+ /food `[list]`
-+ /teleport `<player>`
-+ /teleport `<x> <y> <z>`
-+ /unstartkick `<player>`
-+ /slowchat
++ [/clearchat](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#clearchat)
++ [/food `[set]`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#food-set)
++ [/food `[remove]`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#food-remove-id)
++ [/food `[list]`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#food-list)
++ [/teleport `<player>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#teleport-player)
++ [/teleport `<x> <y> <z>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#teleport-x-y-z)
++ [/unstartkick `<player>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#unstartkick-player)
++ [/slowchat](https://github.com/JustinSGD/CityBuild-Wiki/wiki/Team-&-Admin-Commands#slowchat)
 ***
 ### `/clearchat`
 **Permissions:** citybuild.clearchat.use <br>
