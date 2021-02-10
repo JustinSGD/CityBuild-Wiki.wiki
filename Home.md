@@ -15,4 +15,4 @@ The CityBuild plugin is up to date and will be adapted to future Minecraft updat
 + SlowChat System
 
 ## Support
-<iframe src="https://discord.com/widget?id=754742963661176914&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+[logo]: https://discord.com/api/guilds/754742963661176914/widget.json "Logo Title Text 2"
