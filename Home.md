@@ -13,6 +13,7 @@ The CityBuild plugin is up to date and will be adapted to future Minecraft updat
 + Teleport System
 + VoteKick System
 + SlowChat System
++ Hex Color Support
 
 ## Support
 ![https://discord.gg9p2gp4eWC5](https://discordapp.com/api/guilds/754742963661176914/widget.png?style=banner2)
