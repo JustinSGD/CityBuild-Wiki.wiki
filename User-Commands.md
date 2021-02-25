@@ -5,6 +5,7 @@
 + [/schild](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#schild)
 + [/status `<message>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
 + [/startkick `<player> <reason>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
++ /head `<player>`
 ***
 ### `/schild`
 **Permissions:** citybuild.schild.use <br>
@@ -17,3 +18,7 @@ With this command it is possible to set a status when joining a player. Each pla
 ### `/startkick <player> <reason>`
 **Permissions:** citybuild.startkick.use <br>
 With this command a player can get a time out. A VoteKick starts. Every online player now has the chance to vote. A player is only kicked when the majority have voted for it.
+***
+### `/head <player>`
+**Permissions:** citybuild.head.use <br>
+With this command it is possible to give players heads. This command has a cooldown, which can be set in the config.
