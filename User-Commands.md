@@ -5,7 +5,7 @@
 + [/schild](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#schild)
 + [/status `<message>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
 + [/startkick `<player> <reason>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
-+ /head `<player>`
++ [/head `<player>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#head-player)
 ***
 ### `/schild`
 **Permissions:** citybuild.schild.use <br>
