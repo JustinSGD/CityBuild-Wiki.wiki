@@ -6,6 +6,7 @@
 + [/status `<message>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
 + [/startkick `<player> <reason>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#status-message)
 + [/head `<player>`](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#head-player)
++ [/breakblock](https://github.com/JustinSGD/CityBuild-Wiki/wiki/User-Commands#breakblock)
 ***
 ### `/schild`
 **Permissions:** citybuild.schild.use <br>
@@ -22,3 +23,7 @@ With this command a player can get a time out. A VoteKick starts. Every online p
 ### `/head <player>`
 **Permissions:** citybuild.head.use <br>
 With this command it is possible to give players heads. This command has a cooldown, which can be set in the config.
+***
+### `/breakblock`
+**Permissions:** citybuild.breakblock.use <br>
+With this command it is possible to destroy minable blocks. This command has a cooldown, which can be set in the config.
